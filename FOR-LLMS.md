@@ -206,7 +206,7 @@ This repository is the Decision engine of the Gnomon Platform: a Python package,
 - factlattice-engine: optional; the answer files are readable and writable without it
 - factlattice-engine-adds: a typed answer writer, installed with `"dsd-engine[engine] @ git+https://github.com/740Dave/decision-engine"` (the extra installs FactLattice from GitHub at the pinned commit), used only when a Python caller passes `prefer_typed=True` and `factlattice` is importable; otherwise the plain writer is used and a warning is printed once on stderr; querying and traversal of the answer files is FactLattice's own function
 - limit-engine-extra: the name `factlattice` on PyPI is a 0.0.0 name-reservation placeholder with no code, reserved by the maintainers on 2026-11-26, so a plain requirement would install an empty placeholder; the `engine` extra therefore names FactLattice's public repository at one exact commit (no tags exist, never a branch); when either package is published to PyPI the reference moves to a version pin, and that change is the trigger to revisit; installing the extra needs network access and `git`
-- engine-extra-reference: `factlattice @ git+https://github.com/740Dave/factlattice.git@a0bea8b6f0f0698321afb5b6d2a808ec3a345f22`
+- engine-extra-reference: `factlattice @ git+https://github.com/BurnettZone/factlattice.git@d32ceae546dd4002390fb7c3ee2c9755a33e362d`
 - engine-extra-check: tests/test_engine_extra.py installs the extra in a clean venv and fails if the imported engine is the placeholder or missing; it is skipped, with a reason, when the network or git is unavailable
 - source: pyproject.toml, optional-dependencies; dsd_engine/writer.py (make_decision_writer); README.md, "The engine extra"
 

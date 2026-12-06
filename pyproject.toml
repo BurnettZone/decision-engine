@@ -34,7 +34,7 @@ dsd-engine = "dsd_engine.cli:main"
 # commit (no tags exist), never a branch. When either package is published to PyPI, this reference moves to a
 # version pin; that change is the trigger to revisit this line. The engine is never required to write or read
 # answer files. tests/test_engine_extra.py checks in a clean venv that the extra gives a working engine.
-engine = ["factlattice @ git+https://github.com/740Dave/factlattice.git@a0bea8b6f0f0698321afb5b6d2a808ec3a345f22"]
+engine = ["factlattice @ git+https://github.com/BurnettZone/factlattice.git@d32ceae546dd4002390fb7c3ee2c9755a33e362d"]
 
 [tool.setuptools]
 packages = ["dsd_engine"]

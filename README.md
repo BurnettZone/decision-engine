@@ -217,7 +217,7 @@ The name `factlattice` on PyPI is a 0.0.0 name-reservation placeholder with no c
 
     pip install "dsd-engine[engine] @ git+https://github.com/740Dave/decision-engine"
 
-which pulls in `factlattice @ git+https://github.com/740Dave/factlattice.git@a0bea8b6f0f0698321afb5b6d2a808ec3a345f22`. It needs network access and `git`. **A limit:** when either package is published to PyPI, this reference moves to a version pin, and that change is the trigger to revisit it. The same FactLattice can be installed on its own with `pip install "factlattice @ git+https://github.com/740Dave/factlattice.git@a0bea8b6f0f0698321afb5b6d2a808ec3a345f22"`.
+which pulls in `factlattice @ git+https://github.com/BurnettZone/factlattice.git@d32ceae546dd4002390fb7c3ee2c9755a33e362d`. It needs network access and `git`. **A limit:** when either package is published to PyPI, this reference moves to a version pin, and that change is the trigger to revisit it. The same FactLattice can be installed on its own with `pip install "factlattice @ git+https://github.com/BurnettZone/factlattice.git@d32ceae546dd4002390fb7c3ee2c9755a33e362d"`.
 
 What the engine adds is the *typed* answer writer, which checks every write against FactLattice's parser. It is used only when a Python caller passes `prefer_typed=True` and `factlattice` is importable; if it is not, the plain-text writer is used and a warning is printed once on stderr. The command line never uses it. Both writers write the same file format, and the plain writer needs nothing but the standard library.
 
