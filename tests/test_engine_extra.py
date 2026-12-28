@@ -22,8 +22,8 @@ import pytest
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(HERE)
-FL_URL = "https://github.com/740Dave/factlattice.git"
-PIN_RE = re.compile(r"\Afactlattice @ git\+https://github\.com/740Dave/factlattice\.git@[0-9a-f]{40}\Z")
+FL_URL = "https://github.com/BurnettZone/factlattice.git"
+PIN_RE = re.compile(r"\Afactlattice @ git\+https://github\.com/BurnettZone/factlattice\.git@[0-9a-f]{40}\Z")
 
 
 def judge(info):
